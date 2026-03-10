@@ -1,0 +1,14 @@
+# Dependencies
+node_modules
+
+# Next.js build output
+.next
+
+# Local env (secrets)
+.env.local
+
+# Vercel
+.vercel
+
+# macOS
+.DS_Store
